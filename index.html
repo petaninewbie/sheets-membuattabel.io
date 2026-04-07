@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Ajar TIK Kelas X - Google Spreadsheet</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #fcfcfc;
+        }
+        h1 {
+            color: #1a73e8;
+            text-align: center;
+            border-bottom: 2px solid #1a73e8;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #202124;
+            margin-top: 30px;
+            background-color: #e8eaed;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        h3 {
+            color: #1a73e8;
+        }
+        p {
+            margin-bottom: 15px;
+        }
+        ul, ol {
+            margin-bottom: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+            background-color: #fff;
+        }
+        th, td {
+            border: 1px solid #dadce0;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f1f3f4;
+            color: #202124;
+            font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        blockquote {
+            background-color: #e8f0fe;
+            border-left: 5px solid #1a73e8;
+            margin: 20px 0;
+            padding: 15px;
+            font-style: italic;
+        }
+        code {
+            background-color: #f1f3f4;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-family: 'Courier New', Courier, monospace;
+            color: #d93025;
+            font-weight: bold;
+        }
+        hr {
+            border: 0;
+            height: 1px;
+            background-color: #dadce0;
+            margin: 40px 0;
+        }
+        .highlight {
+            background-color: #fef7e0;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 5px solid #fbbc04;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Materi Ajar TIK Kelas X: Pengolahan Data Dasar dengan Google Spreadsheet</h1>
+    <p><strong>Topik:</strong> Membuat dan Menghitung Daftar Harga Jual Buku<br>
+    <strong>Alokasi Waktu:</strong> 1 x Pertemuan (45 - 90 Menit)</p>
+
+    <hr>
+
+    <h2>BAGIAN 1: MATERI TEORI (PENGANTAR GOOGLE SPREADSHEET)</h2>
+
+    <h3>1. Apa itu Google Spreadsheet?</h3>
+    <p>Google Spreadsheet adalah aplikasi pengolah angka (<em>spreadsheet</em>) berbasis cloud yang disediakan oleh Google secara gratis. Berbeda dengan Microsoft Excel yang bersifat luring (<em>offline</em>), Google Spreadsheet memungkinkan kita untuk menyimpan data secara otomatis di internet dan berkolaborasi dengan orang lain secara bersamaan.</p>
+
+    <h3>2. Komponen Utama Lembar Kerja</h3>
+    <ul>
+        <li><strong>Kolom (Column):</strong> Bagian yang memanjang secara vertikal (atas ke bawah), ditandai dengan huruf (A, B, C, ...).</li>
+        <li><strong>Baris (Row):</strong> Bagian yang memanjang secara horizontal (kiri ke kanan), ditandai dengan angka (1, 2, 3, ...).</li>
+        <li><strong>Sel (Cell):</strong> Kotak tunggal yang merupakan pertemuan antara kolom dan baris. Contoh: <strong>C5</strong> adalah sel di kolom C baris 5.</li>
+        <li><strong>Rentang (Range):</strong> Kumpulan dari beberapa sel. Contoh: <strong>A1:B10</strong>.</li>
+    </ul>
+
+    <h3>3. Tipe Data dalam Spreadsheet</h3>
+    <ul>
+        <li><strong>Teks:</strong> Judul, nama barang, atau keterangan.</li>
+        <li><strong>Angka (Number):</strong> Data numerik yang bisa dihitung.</li>
+        <li><strong>Mata Uang (Currency):</strong> Format angka khusus untuk uang (Contoh: Rp10.000).</li>
+        <li><strong>Persentase (Percentage):</strong> Data dalam bentuk persen (Contoh: 10%).</li>
+    </ul>
+
+    <h3>4. Rumus Dasar (Formula)</h3>
+    <p>Setiap rumus di Google Spreadsheet <strong>HARUS</strong> diawali dengan tanda sama dengan (<code>=</code>).</p>
+    <ul>
+        <li><strong>Perkalian:</strong> Menggunakan simbol bintang (<code>*</code>). Contoh: <code>=C2*D2</code></li>
+        <li><strong>Penjumlahan:</strong> Menggunakan simbol tambah (<code>+</code>). Contoh: <code>=C2+E2</code></li>
+        <li><strong>SUM:</strong> Fungsi untuk menjumlahkan banyak data sekaligus. Contoh: <code>=SUM(F2:F10)</code></li>
+    </ul>
+
+    <hr>
+
+    <h2>BAGIAN 2: MODUL PRAKTIKUM (DAFTAR HARGA JUAL BUKU)</h2>
+    <p><strong>Tujuan:</strong> Siswa mampu membuat tabel otomatis yang menghitung harga jual buku berdasarkan persentase keuntungan.</p>
+
+    <h3>Langkah-Langkah:</h3>
+
+    <h4>A. Persiapan Dokumen</h4>
+    <ol>
+        <li>Buka browser dan akses <code>sheets.new</code>.</li>
+        <li>Beri nama file di pojok kiri atas: <strong>TIK10_DaftarHargaBuku_NamaSiswa</strong>.</li>
+    </ol>
+
+    <h4>B. Input Data (Header & Konten)</h4>
+    <ol>
+        <li>Masukkan judul kolom pada baris pertama sebagai berikut:
+            <ul>
+                <li><strong>A1:</strong> No</li>
+                <li><strong>B1:</strong> Judul Buku</li>
+                <li><strong>C1:</strong> Harga Beli (Rp)</li>
+                <li><strong>D1:</strong> Persentase Untung (%)</li>
+                <li><strong>E1:</strong> Nominal Untung (Rp)</li>
+                <li><strong>F1:</strong> Harga Jual (Rp)</li>
+            </ul>
+        </li>
+        <li>Masukkan minimal 5 data buku contoh (Isi kolom A, B, C, dan D saja).<br>
+            <em>Contoh:</em> Judul: "Laskar Pelangi", Harga Beli: 50000, Persentase Untung: 20%.
+        </li>
+    </ol>
+
+    <h4>C. Mengatur Format Sel</h4>
+    <ol>
+        <li>Blok kolom <strong>C, E, dan F</strong>. Klik menu <strong>Format > Angka > Mata Uang (Custom IDR)</strong>.</li>
+        <li>Blok kolom <strong>D</strong>. Klik ikon persen (<code>%</code>) pada toolbar. (Ingat: jika mengetik 20, maka akan jadi 2000%, maka ketiklah 0.2 atau ketik langsung "20%").</li>
+    </ol>
+
+    <h4>D. Memasukkan Rumus Otomatis</h4>
+    <ol>
+        <li><strong>Menghitung Nominal Untung (Kolom E):</strong><br>
+            Klik sel <strong>E2</strong>, ketik: <code>=C2*D2</code>, lalu tekan Enter.
+        </li>
+        <li><strong>Menghitung Harga Jual (Kolom F):</strong><br>
+            Klik sel <strong>F2</strong>, ketik: <code>=C2+E2</code>, lalu tekan Enter.
+        </li>
+        <li><strong>Auto-fill:</strong> Tarik kotak kecil di pojok kanan bawah sel E2 dan F2 ke bawah untuk mengisi baris lainnya secara otomatis.</li>
+    </ol>
+
+    <h4>E. Estetika Tabel</h4>
+    <ol>
+        <li>Blok seluruh tabel (A1:F6).</li>
+        <li>Klik ikon <strong>Borders</strong> (Garis Batas) > pilih <strong>All Borders</strong>.</li>
+        <li>Beri warna latar (<em>Fill Color</em>) pada bagian Header (Baris 1) agar terlihat menarik.</li>
+    </ol>
+
+    <hr>
+
+    <h2>BAGIAN 3: RUBRIK PENILAIAN (EVALUASI SISWA)</h2>
+    <p>Rubrik ini bertujuan agar siswa tahu aspek apa yang dinilai dan termotivasi untuk mengerjakan dengan teliti.</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Aspek Penilaian</th>
+                <th>Kriteria Mahir (4)</th>
+                <th>Kriteria Cakap (3)</th>
+                <th>Kriteria Dasar (2)</th>
+                <th>Kriteria Perlu Bimbingan (1)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Kelengkapan Data</strong></td>
+                <td>Memasukkan > 5 data buku dengan lengkap dan logis.</td>
+                <td>Memasukkan 5 data buku dengan lengkap.</td>
+                <td>Memasukkan 3-4 data buku.</td>
+                <td>Memasukkan < 3 data buku.</td>
+            </tr>
+            <tr>
+                <td><strong>Ketepatan Rumus</strong></td>
+                <td>Rumus Nominal Untung & Harga Jual 100% benar dan otomatis.</td>
+                <td>Rumus benar, namun ada sedikit kesalahan logika di satu sel.</td>
+                <td>Rumus diketik manual (bukan rumus sel) atau banyak yang salah.</td>
+                <td>Tidak menggunakan rumus sama sekali.</td>
+            </tr>
+            <tr>
+                <td><strong>Format Data</strong></td>
+                <td>Menggunakan format Mata Uang (Rp) dan Persen (%) dengan tepat.</td>
+                <td>Menggunakan format Mata Uang namun lupa format Persen (atau sebaliknya).</td>
+                <td>Data angka ada, namun tidak diformat (hanya angka polos).</td>
+                <td>Data berantakan dan sulit dibaca.</td>
+            </tr>
+            <tr>
+                <td><strong>Estetika (Tampilan)</strong></td>
+                <td>Tabel rapi, menggunakan border, warna header, dan perataan teks yang sangat baik.</td>
+                <td>Tabel menggunakan border dan warna namun kurang rapi.</td>
+                <td>Tabel hanya menggunakan border tanpa warna/perataan.</td>
+                <td>Tabel tidak bergaris (polos).</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <blockquote>
+        <strong>Skor Maksimal: 16</strong><br>
+        <strong>Penghitungan Nilai:</strong> <code>(Skor Perolehan / 16) x 100</code>
+    </blockquote>
+
+    <div class="highlight">
+        <strong>💡 Tips Motivasi untuk Siswa:</strong><br>
+        <em>"Siapa yang bisa menambahkan fungsi <code>=SUM</code> untuk total keuntungan di bagian paling bawah dan hasilnya benar, akan mendapatkan poin bonus +5!"</em>
+    </div>
+
+</body>
+</html>

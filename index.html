@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Materi Ajar TIK Kelas X - Google Spreadsheet</title>
+    <title>Materi Ajar TIK Kelas X - Google Spreadsheet : Membuat Tabel</title>
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -12,29 +12,45 @@
             max-width: 900px;
             margin: 0 auto;
             padding: 20px;
-            background-color: #fcfcfc;
+            background-color: #f8f9fa;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
         }
         h1 {
             color: #1a73e8;
             text-align: center;
-            border-bottom: 2px solid #1a73e8;
-            padding-bottom: 10px;
+            border-bottom: 3px solid #1a73e8;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
         }
         h2 {
             color: #202124;
-            margin-top: 30px;
+            margin-top: 40px;
             background-color: #e8eaed;
-            padding: 10px;
-            border-radius: 5px;
+            padding: 12px 15px;
+            border-left: 5px solid #1a73e8;
+            border-radius: 4px;
         }
         h3 {
             color: #1a73e8;
+            margin-top: 25px;
+            border-bottom: 1px dashed #dadce0;
+            padding-bottom: 5px;
+        }
+        h4 {
+            color: #3c4043;
+            margin-top: 20px;
         }
         p {
             margin-bottom: 15px;
         }
         ul, ol {
             margin-bottom: 20px;
+            padding-left: 25px;
         }
         li {
             margin-bottom: 8px;
@@ -54,6 +70,7 @@
             background-color: #f1f3f4;
             color: #202124;
             font-weight: bold;
+            text-align: center;
         }
         tr:nth-child(even) {
             background-color: #f8f9fa;
@@ -64,14 +81,16 @@
             margin: 20px 0;
             padding: 15px;
             font-style: italic;
+            border-radius: 0 4px 4px 0;
         }
         code {
             background-color: #f1f3f4;
-            padding: 2px 5px;
-            border-radius: 3px;
+            padding: 3px 6px;
+            border-radius: 4px;
             font-family: 'Courier New', Courier, monospace;
             color: #d93025;
             font-weight: bold;
+            font-size: 0.95em;
         }
         hr {
             border: 0;
@@ -84,16 +103,30 @@
             padding: 15px;
             border-radius: 5px;
             border-left: 5px solid #fbbc04;
+            margin-top: 20px;
+        }
+        .intro-box {
+            background-color: #e6f4ea;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #ceead6;
+            margin-bottom: 20px;
+        }
+        .emoji {
+            font-size: 1.2em;
         }
     </style>
 </head>
 <body>
 
-    <h1>Materi Ajar TIK Kelas X: Pengolahan Data Dasar dengan Google Spreadsheet</h1>
-    <p><strong>Topik:</strong> Membuat dan Menghitung Daftar Harga Jual Buku<br>
-    <strong>Alokasi Waktu:</strong> 1 x Pertemuan (45 - 90 Menit)</p>
+<div class="container">
 
-    <hr>
+    <h1>Materi Ajar TIK Kelas X: Pengolahan Data Dasar dengan Google Spreadsheet</h1>
+    
+    <div align="center">
+        <p><strong>Topik:</strong> Membuat dan Menghitung Daftar Harga Jual Buku<br>
+        <strong>Alokasi Waktu:</strong> 1 x Pertemuan (45 - 90 Menit)</p>
+    </div>
 
     <h2>BAGIAN 1: MATERI TEORI (PENGANTAR GOOGLE SPREADSHEET)</h2>
 
@@ -124,61 +157,98 @@
         <li><strong>SUM:</strong> Fungsi untuk menjumlahkan banyak data sekaligus. Contoh: <code>=SUM(F2:F10)</code></li>
     </ul>
 
-    <hr>
+    <h2>BAGIAN 2: NASKAH MODUL PRAKTIK <br><small style="font-weight: normal; font-size: 0.8em;">(MENJADI PEMILIK TOKO BUKU)</small></h2>
+    
+    <div class="intro-box">
+        <p><span class="emoji">🌟</span> <strong>Pengantar Bekerja (Instruksi Awal)</strong><br>
+        <em>Halo semuanya! Hari ini, bayangkan kalian semua adalah seorang pengusaha muda yang baru saja membuka sebuah toko buku yang keren. Sebagai pemilik toko, kalian tentu harus mendata buku apa saja yang kalian jual, berapa harga belinya dari penerbit, dan berapa harga jualnya ke pelanggan agar kalian mendapatkan untung. Kita akan menggunakan keajaiban <strong>Google Spreadsheet</strong> untuk menghitung semuanya secara otomatis. Sudah siap? Mari kita mulai!</em></p>
+    </div>
 
-    <h2>BAGIAN 2: MODUL PRAKTIKUM (DAFTAR HARGA JUAL BUKU)</h2>
-    <p><strong>Tujuan:</strong> Siswa mampu membuat tabel otomatis yang menghitung harga jual buku berdasarkan persentase keuntungan.</p>
-
-    <h3>Langkah-Langkah:</h3>
-
-    <h4>A. Persiapan Dokumen</h4>
+    <h3><span class="emoji">🛠️</span> Langkah 1: Membuka Lembar Kerja Baru</h3>
     <ol>
-        <li>Buka browser dan akses <code>sheets.new</code>.</li>
-        <li>Beri nama file di pojok kiri atas: <strong>TIK10_DaftarHargaBuku_NamaSiswa</strong>.</li>
+        <li>Buka aplikasi <em>browser</em> (Google Chrome atau Mozilla Firefox) di komputer kalian.</li>
+        <li>Pastikan kalian sudah <em>login</em> menggunakan akun Google (Gmail) masing-masing.</li>
+        <li>Di kolom pencarian alamat web (URL) paling atas, ketik kode rahasia ini: <code>sheets.new</code>, lalu tekan <strong>Enter</strong>.</li>
+        <li><em>Voila!</em> Sebuah kertas kerja berkotak-kotak kosong akan muncul di layar kalian.</li>
+        <li>Jangan lupa beri nama dokumen kalian. Klik tulisan <em>Untitled spreadsheet</em> di pojok kiri atas, lalu ketik: <strong>TIK10_TokoBuku_[Nama Kalian]</strong>.</li>
     </ol>
 
-    <h4>B. Input Data (Header & Konten)</h4>
+    <h3><span class="emoji">📝</span> Langkah 2: Membuat Kerangka Tabel (Header)</h3>
+    <p><em>Tabel yang baik harus punya judul kolom yang jelas agar tidak membingungkan. Mari kita buat kepalanya dulu.</em></p>
     <ol>
-        <li>Masukkan judul kolom pada baris pertama sebagai berikut:
+        <li>Klik pada kotak paling ujung kiri atas, yaitu <strong>Sel A1</strong>.</li>
+        <li>Ketik secara berurutan ke samping kanan (Kalian bisa menekan tombol <strong>Tab</strong> di <em>keyboard</em> untuk berpindah ke kanan):
             <ul>
-                <li><strong>A1:</strong> No</li>
-                <li><strong>B1:</strong> Judul Buku</li>
-                <li><strong>C1:</strong> Harga Beli (Rp)</li>
-                <li><strong>D1:</strong> Persentase Untung (%)</li>
-                <li><strong>E1:</strong> Nominal Untung (Rp)</li>
-                <li><strong>F1:</strong> Harga Jual (Rp)</li>
+                <li>Di <strong>A1</strong> ketik: <strong>No</strong></li>
+                <li>Di <strong>B1</strong> ketik: <strong>Judul Buku</strong></li>
+                <li>Di <strong>C1</strong> ketik: <strong>Harga Beli</strong></li>
+                <li>Di <strong>D1</strong> ketik: <strong>Persentase Untung</strong></li>
+                <li>Di <strong>E1</strong> ketik: <strong>Nominal Untung</strong></li>
+                <li>Di <strong>F1</strong> ketik: <strong>Harga Jual</strong></li>
             </ul>
         </li>
-        <li>Masukkan minimal 5 data buku contoh (Isi kolom A, B, C, dan D saja).<br>
-            <em>Contoh:</em> Judul: "Laskar Pelangi", Harga Beli: 50000, Persentase Untung: 20%.
-        </li>
+        <li>Agar terlihat seperti judul yang tegas, blok sel A1 sampai F1, lalu tekan <strong>Ctrl + B</strong> untuk menebalkannya (<em>Bold</em>).</li>
     </ol>
 
-    <h4>C. Mengatur Format Sel</h4>
+    <h3><span class="emoji">📚</span> Langkah 3: Mengisi Data Gudang</h3>
+    <p><em>Sekarang, mari kita masukkan daftar buku yang ada di gudang toko kalian.</em></p>
     <ol>
-        <li>Blok kolom <strong>C, E, dan F</strong>. Klik menu <strong>Format > Angka > Mata Uang (Custom IDR)</strong>.</li>
-        <li>Blok kolom <strong>D</strong>. Klik ikon persen (<code>%</code>) pada toolbar. (Ingat: jika mengetik 20, maka akan jadi 2000%, maka ketiklah 0.2 atau ketik langsung "20%").</li>
+        <li>Di bawah kolom <strong>No</strong> dan <strong>Judul Buku</strong> (Baris 2 sampai 6), masukkan 5 buah buku favorit kalian.</li>
+        <li>Di bawah kolom <strong>Harga Beli</strong> (Kolom C), ketik angka harga belinya. <br><strong>Penting:</strong> Ketik angkanya saja, tanpa titik dan tanpa "Rp". Contoh: ketik <code>50000</code>, bukan <code>Rp 50.000</code>.</li>
+        <li>Di bawah kolom <strong>Persentase Untung</strong> (Kolom D), tentukan berapa persen keuntungan yang ingin kalian ambil. <br><strong>Penting:</strong> Pastikan kalian mengetik simbol persennya. Contoh: ketik <code>20%</code>.</li>
     </ol>
 
-    <h4>D. Memasukkan Rumus Otomatis</h4>
+    <h3><span class="emoji">🪄</span> Langkah 4: Memberi Sentuhan Ajaib (Format Sel)</h3>
+    <p><em>Melihat angka tanpa titik pasti membuat pusing, kan? Mari kita ubah menjadi format uang yang rapi.</em></p>
     <ol>
-        <li><strong>Menghitung Nominal Untung (Kolom E):</strong><br>
-            Klik sel <strong>E2</strong>, ketik: <code>=C2*D2</code>, lalu tekan Enter.
-        </li>
-        <li><strong>Menghitung Harga Jual (Kolom F):</strong><br>
-            Klik sel <strong>F2</strong>, ketik: <code>=C2+E2</code>, lalu tekan Enter.
-        </li>
-        <li><strong>Auto-fill:</strong> Tarik kotak kecil di pojok kanan bawah sel E2 dan F2 ke bawah untuk mengisi baris lainnya secara otomatis.</li>
+        <li>Blok semua angka yang ada di bawah kolom <strong>Harga Beli</strong> (C2 sampai C6).</li>
+        <li>Perhatikan menu di bagian paling atas. Cari tulisan <strong>Format</strong>, lalu klik <strong>Angka</strong>, geser ke kanan, dan pilih <strong>Mata Uang Khusus (Rupiah Indonesia)</strong>.</li>
+        <li>Coba lihat! Angka kalian sekarang sudah memiliki tulisan "Rp" dan titik pemisah ribuan secara otomatis.</li>
     </ol>
 
-    <h4>E. Estetika Tabel</h4>
+    <h3><span class="emoji">🤖</span> Langkah 5: Memerintahkan Komputer Menghitung (Rumus)</h3>
+    <p><em>Ini dia bagian paling seru! Kita tidak perlu kalkulator, biarkan Google Spreadsheet yang menghitungnya.</em></p>
+    
+    <h4>A. Menghitung Nominal Untung (Kolom E)</h4>
+    <blockquote><em>Rumusnya: Harga Beli dikali Persentase Untung.</em></blockquote>
     <ol>
-        <li>Blok seluruh tabel (A1:F6).</li>
-        <li>Klik ikon <strong>Borders</strong> (Garis Batas) > pilih <strong>All Borders</strong>.</li>
-        <li>Beri warna latar (<em>Fill Color</em>) pada bagian Header (Baris 1) agar terlihat menarik.</li>
+        <li>Klik <strong>Sel E2</strong>.</li>
+        <li>Ketik tanda sama dengan: <code>=</code> (Ingat, setiap rumus wajib pakai sama dengan).</li>
+        <li>Klik <strong>Sel C2</strong> (Harga Beli), lalu ketik tanda bintang <code>*</code> (ini adalah simbol kali di komputer), lalu klik <strong>Sel D2</strong> (Persentase).</li>
+        <li>Jika di layar terlihat rumus <code>=C2*D2</code>, langsung tekan <strong>Enter</strong>!</li>
     </ol>
 
-    <hr>
+    <h4>B. Menghitung Harga Jual (Kolom F)</h4>
+    <blockquote><em>Rumusnya: Harga Beli ditambah Nominal Untung.</em></blockquote>
+    <ol>
+        <li>Klik <strong>Sel F2</strong>.</li>
+        <li>Ketik <code>=</code></li>
+        <li>Klik <strong>Sel C2</strong>, ketik tanda tambah <code>+</code>, lalu klik <strong>Sel E2</strong>.</li>
+        <li>Jika di layar terlihat rumus <code>=C2+E2</code>, tekan <strong>Enter</strong>!</li>
+    </ol>
+
+    <h4>C. Menyalin Cepat (Auto-Fill)</h4>
+    <ol>
+        <li>Apakah kalian harus mengetik rumus lagi untuk buku kedua, ketiga, dan seterusnya? <strong>TIDAK PERLU!</strong></li>
+        <li>Klik kembali <strong>Sel E2</strong> (yang sudah ada hasil untungnya).</li>
+        <li>Arahkan <em>mouse</em> kalian ke kotak biru kecil di sudut kanan bawah sel tersebut, sampai kursor berubah menjadi tanda <strong>+</strong> (plus).</li>
+        <li>Klik, tahan, dan seret (<em>drag</em>) ke bawah sampai baris ke-6. Lepaskan! Komputer akan menghitung semuanya dalam kedipan mata.</li>
+        <li>Lakukan hal yang sama untuk kolom <strong>F2</strong>.</li>
+    </ol>
+
+    <h3><span class="emoji">🎨</span> Langkah 6: Tahap Akhir (Merapikan Toko)</h3>
+    <p><em>Data kalian sudah benar, tapi tampilannya masih berantakan. Mari kita rapikan!</em></p>
+    <ol>
+        <li><strong>Memberi Garis:</strong> Blok seluruh tabel dari ujung A1 sampai F6. Cari ikon kotak jendela kecil di menu atas bernama <strong>Batas</strong> (<em>Borders</em>), klik dan pilih <strong>Semua Garis Batas</strong>.</li>
+        <li><strong>Memberi Warna:</strong> Blok kembali judul kolom (A1 sampai F1). Cari ikon ember cat tumpah (<em>Fill Color</em>) di menu atas, dan pilih warna favorit kalian untuk menjadi warna latar judul tabel.</li>
+    </ol>
+
+    <div class="highlight">
+        <p><span class="emoji">🏆</span> <strong>Tantangan Ekstra! (Bonus Poin)</strong><br>
+        <em>Tugas utama selesai! Tapi bagi kalian yang ingin menjadi pemilik toko tingkat lanjut, ada tantangan bonus:</em><br><br>
+        Coba buat satu baris baru di paling bawah tabel. Beri nama "TOTAL KESELURUHAN". Bisakah kalian menemukan cara menggunakan rumus <code>=SUM(...)</code> untuk menjumlahkan seluruh <em>Harga Jual</em> dari kelima buku tersebut secara otomatis?</p>
+        <p><em>Selamat berlatih dan berkreasi! Jika ada yang bingung, jangan ragu untuk angkat tangan dan panggil instruktur.</em></p>
+    </div>
 
     <h2>BAGIAN 3: RUBRIK PENILAIAN (EVALUASI SISWA)</h2>
     <p>Rubrik ini bertujuan agar siswa tahu aspek apa yang dinilai dan termotivasi untuk mengerjakan dengan teliti.</p>
@@ -199,7 +269,7 @@
                 <td>Memasukkan > 5 data buku dengan lengkap dan logis.</td>
                 <td>Memasukkan 5 data buku dengan lengkap.</td>
                 <td>Memasukkan 3-4 data buku.</td>
-                <td>Memasukkan < 3 data buku.</td>
+                <td>Memasukkan &lt; 3 data buku.</td>
             </tr>
             <tr>
                 <td><strong>Ketepatan Rumus</strong></td>
@@ -230,6 +300,7 @@
         <strong>Penghitungan Nilai:</strong> <code>(Skor Perolehan / 16) x 100</code>
     </blockquote>
 
+</div>
     <div class="highlight">
         <strong>💡 Tips Motivasi untuk Siswa:</strong><br>
         <em>"Siapa yang bisa menambahkan fungsi <code>=SUM</code> untuk total keuntungan di bagian paling bawah dan hasilnya benar, akan mendapatkan poin bonus +5!"</em>
